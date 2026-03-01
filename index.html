@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #eaeaea;
+    }
+    header {
+      padding: 24px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: #aaa;
+      font-size: 14px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .sections {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 30px;
+    }
+    .section h2 {
+      margin-bottom: 16px;
+      font-size: 20px;
+      border-bottom: 1px solid #222;
+      padding-bottom: 8px;
+    }
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .card {
+      background: #151515;
+      border: 1px solid #222;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .card img, .card video {
+      width: 100%;
+      display: block;
+    }
+    .card .info {
+      padding: 12px;
+      font-size: 14px;
+      color: #bbb;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      border-top: 1px solid #222;
+      margin-top: 40px;
+      font-size: 13px;
+    }
+    @media (max-width: 900px) {
+      .sections {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Horror Game Showcase</h1>
+    <p>In‑game screenshots and gameplay clips</p>
+  </header>
+
+  <div class="container">
+    <div class="sections">
+
+      <!-- Images Section -->
+      <div class="section">
+        <h2>Images</h2>
+        <div class="stack">
+
+          <div class="card">
+            <img src="Imagess/Screenshot 2026-03-01 211823.jpg" alt="Environment screenshot">
+            <div class="info">Environment showcase</div>
+          </div>
+
+          <div class="card">
+            <img src="Imagess/Screenshot 2026-03-01 211849.jpg" alt="Environment screenshot">
+            <div class="info">Environment showcase</div>
+          </div>
+
+          <div class="card">
+            <img src="Imagess/new.jpg" alt="Environment screenshot">
+            <div class="info">Environment showcase</div>
+          </div>
+
+           <div class="card">
+            <img src="Imagess/Screenshot 2026-03-01 212426.jpg" alt="Environment screenshot">
+            <div class="info">Environment showcase</div>
+          </div>
+
+          <div class="card">
+            <img src="Imagess/Screenshot 2026-03-01 212526.jpg" alt="Environment screenshot">
+            <div class="info">Environment showcase</div>
+          </div>
+
+          <div class="card">
+            <img src="Imagess/Screenshot 2026-03-01 212548.jpg" alt="Environment screenshot">
+            <div class="info">Environment showcase</div>
+          </div>
+
+        </div>
+      </div>
+
+                  <!-- Videos Section (Middle) -->
+      <div class="section">
+        <h2>Videos</h2>
+        <div class="stack">
+
+          <div class="card">
+            <video controls muted>
+              <source src="videos/2026-03-01 21-42-15.mp4" type="video/mp4">
+            </video>
+            <div class="info">Gameplay Environment/Atmosphere</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Code & Blueprints Section (Right) -->
+      <div class="section">
+        <h2>Code & Blueprints</h2>
+        <div class="stack">
+
+          <div class="card">
+            <img src="Imagess/Screenshot 2026-03-01 212341.jpg" alt="Blueprint graph">
+            <div class="info">Blueprint logic</div>
+          </div>
+
+          <div class="card">
+            <img src="Imagess/code1.jpg" alt="Code screenshot">
+            <div class="info">Example code #1</div>
+          </div>
+
+           <div class="card">
+            <img src="Imagess/code2.jpg" alt="Code screenshot">
+            <div class="info">Example code #2</div>
+          </div>
+
+        </div>
+      </div>
+
+          
+
+        </div>
+      </div>
+
+      
+
+        </div>
+      </div>
+
+    </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Sahil Raikar — Game Developer Portfolio
+  </footer>
+
+</body>
+</html>
